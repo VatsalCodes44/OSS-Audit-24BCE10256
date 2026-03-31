@@ -1,0 +1,2 @@
+On 31 March 2026, I believe open source is about ability to modify and share software.
+I use Git daily and aim to build A full stack project for students for the community.
