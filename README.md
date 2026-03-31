@@ -11,7 +11,7 @@ This project is an audit of the open-source software Git, focusing on its philos
 
 ## 📄 Project Report
 
-[View Report](./report.md)
+[View Report](https://github.com/VatsalCodes44/OSS-Audit-24BCE10256/blob/main/Project_Report/OSS_Audit_24BCE10256.pdf)
 
 ## 📂 Scripts Description
 
